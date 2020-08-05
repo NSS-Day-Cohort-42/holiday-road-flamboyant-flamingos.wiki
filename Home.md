@@ -13,7 +13,8 @@
   - Generates "eateryChosen" Custom Event with ID, dispatched to Event Hub 
 
 
-# Itinerary Preview Section
+## Itinerary Preview Section
+
  
 # Directories / Files
 
@@ -23,5 +24,15 @@
 
 # Naming Conventions
 - Casing
+  - Directory names: camelCase/
+  - Module file names: UpperCase.js
+  - Non-module file names: camelCase.html
+  - Classes:  ".camelCase"
+    - child classes: ".camel__case" (example = .container__divInsideIt)
+    - modifier (styled) classes: ".camel--case" (example = .container--navyBlue)
+  - IDs: "#camelCase"
+
+
+
 - Classes (e.g. -- or __ ) 
 
