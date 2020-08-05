@@ -14,13 +14,15 @@
 
 
 ## Itinerary Preview Section
+  - `<article class="itineraryPreview">`
+
+# Non-Component Page Elements
 
  
 # Directories / Files
 
- 
-
 # Themes/Styling
+  - "Anna" persona
 
 # Naming Conventions
 - Casing
