@@ -1,8 +1,17 @@
 # TEAM POLICIES
 
 * Breaks - check in at top of hour, default is 10 min break
-* Naming conventions
+* Communication - Slack
+* Wireframing/layouts, etc - Miro 
+* Roles - 
+  - Miro badges on board to indicate components being worked on
+  - Individual Assignments on Issues for GH Project Board 
+* Pull requests - 
+  - Request made in slack
+  - PR submitter shares screens as code is reviewed
+  - 3 needed for approval
+* "Next steps" prioritized top-to-bottom in each Project Board column 
+
+----
 * Web resources - page in wiki
 * Media resources - page in wiki
-* Pull requests - 3 needed for approval (make rule in settings?): PR submitter shares screens as code is reviewed
-* "Next steps" prioritized top-to-bottom in each Project B
