@@ -1,3 +1,5 @@
-Project Notes:
-
 # Components 
+
+# Themes/Styling
+
+
