@@ -10,6 +10,7 @@
   - Request made in slack
   - PR submitter shares screens as code is reviewed
   - 3 needed for approval
+  - PR submitter is one who merges after approval conditions met
 * "Next steps" prioritized top-to-bottom in each Project Board column 
 
 ----
