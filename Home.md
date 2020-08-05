@@ -20,6 +20,15 @@
 
  
 # Directories / Files
+- index.html
+
+- scripts/
+  - /main
+  - attractions/
+  - eateries/
+  - parks/
+  - weather/
+
 
 # Themes/Styling
   - "Anna" persona
@@ -30,7 +39,7 @@
   - Module file names: UpperCase.js
   - Non-module file names: camelCase.html
   - Classes:  ".camelCase"
-    - child classes: ".camel__case" (example = .container__divInsideIt)
+    - child classes: ".camel__case" (example = .attractions__dropdown)
     - modifier (styled) classes: ".camel--case" (example = .container--navyBlue)
   - IDs: "#camelCase"
 
