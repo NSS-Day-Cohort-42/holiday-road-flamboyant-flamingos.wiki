@@ -1,41 +1,49 @@
 # Components 
 ## Destination Selectors 
 - Specified as `<dropdown>`s in instructions 
+- **define cross-component styling? One person develops basic HTML/css template for this type of component?**
 
 1. Park Selector 
    - Displays a list of options for a choice of National Park using NPS API
-   - Generates "parkSelected" Custom Event with identifying detail ___ and dispatches it 
+   - On selection, generates "parkSelected" Custom Event with identifying detail ___ and dispatches it 
      - detail must be able to be matched to some location-specific property in Weather Provider data set, such as coordinates; id of that object won't work, as this is a reference to an object's own array and doesn't correlate to anything outside of it
 
 2. Attraction Selector
    - Displays a list of options for a choice of Attraction using Bizarrerie API
-   - Generates "attractionSelected" Custom Event with identifying detail ___ and dispatches it 
+   - On selection, generates "attractionSelected" Custom Event with identifying detail ___ and dispatches it 
 
 3. Eatery Selector
    - Displays a list of options for a choice of Eatery using Eateries API
-   - Generates "attractionSelected" Custom Event with identifying detail ___ and dispatches it
+   - On selection, generates "attractionSelected" Custom Event with identifying detail ___ and dispatches it
 
 ## Destination Previews
+- Each Destination Preview section should display
+  - The chosen destination name
+  - A Details button that **on click?** displays more information about destination
+- **define cross-component styling? One person develops basic HTML/css template for this type of component?**
+ 
 
 4. Park Preview
-   - Displays details about the currently selected park
+   - When a park is selected, displays name and details about the currently selected park
    - Listens for "parkSelected" Custom Event with identifying detail ___ 
 
 5. Attraction Preview
-   - Displays details about the currently selected attraction
+   - When an attraction is selected, displays name and details about the currently selected attraction
    - Listens for "attractionSelected" Custom Event with identifying detail ___ 
 
 6. Eatery Preview 
-   - Displays details about the currently selected eatery 
+   - When an eatery is selected, displays name and details about the currently selected eatery 
    - Listens for "eateryChosen" Custom Event with identifying detail ___ 
 
 ## Other
 
-7. Itinerary Save
-   - Specified as <button> in 
+7. Save Itinerary
+   - Specified as <button> in instructions 
+   - Only enabled when selections exist for all 3 Destinations 
+   - On click, saves a new _itinerary object_ to JSON db 
 
 8. Forecast
-   - Displays 5-day forecast for location selected in Park Select Dropdown 
+   - When Displays 5-day forecast for location selected in Park Select Dropdown 
    - Listens for "parkChosen" custom event
 
 9. Saved Itineraries 
@@ -65,6 +73,7 @@
 
 # Themes/Styling
   - "Anna" persona
+  - **Cross-component styling** : 
 ---
 
 # Naming Conventions
@@ -81,6 +90,7 @@
 # Event handling
 - Route all custom events through const `eventHub = document.querySelector(".container")`
 - Custom Event Naming 
+
 
 
 
