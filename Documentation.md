@@ -1,0 +1,86 @@
+# Components 
+## Destination Selectors 
+- Specified as `<dropdown>`s in instructions 
+
+1. Park Selector 
+   - Displays a list of options for a choice of National Park using NPS API
+   - Generates "parkSelected" Custom Event with identifying detail ___ and dispatches it 
+     - detail must be able to be matched to some location-specific property in Weather Provider data set, such as coordinates; id of that object won't work, as this is a reference to an object's own array and doesn't correlate to anything outside of it
+
+2. Attraction Selector
+   - Displays a list of options for a choice of Attraction using Bizarrerie API
+   - Generates "attractionSelected" Custom Event with identifying detail ___ and dispatches it 
+
+3. Eatery Selector
+   - Displays a list of options for a choice of Eatery using Eateries API
+   - Generates "attractionSelected" Custom Event with identifying detail ___ and dispatches it
+
+## Destination Previews
+
+4. Park Preview
+   - Displays details about the currently selected park
+   - Listens for "parkSelected" Custom Event with identifying detail ___ 
+
+5. Attraction Preview
+   - Displays details about the currently selected attraction
+   - Listens for "attractionSelected" Custom Event with identifying detail ___ 
+
+6. Eatery Preview 
+   - Displays details about the currently selected eatery 
+   - Listens for "eateryChosen" Custom Event with identifying detail ___ 
+
+## Other
+
+7. Itinerary Save
+   - Specified as <button> in 
+
+8. Forecast
+   - Displays 5-day forecast for location selected in Park Select Dropdown 
+   - Listens for "parkChosen" custom event
+
+9. Saved Itineraries 
+   - Displays list of all previously saved itineraries 
+
+---
+ 
+# Directories and Files
+
+- index.html
+
+- scripts/
+  - main/
+  - attractions/
+  - eateries/
+  - parks/
+  - weather/
+
+- styles/
+  - main.css
+
+- personas/
+
+- api/
+
+---
+
+# Themes/Styling
+  - "Anna" persona
+---
+
+# Naming Conventions
+- Casing
+  - Directory names: camelCase/
+  - Module file names: UpperCase.js
+  - Non-module file names: camelCase.html
+  - Classes:  ".camelCase"
+    - child classes: ".camel__case" (example = .attractions__selector)
+    - modifier (styled) classes: ".camel--case" (example = .container--navyBlue)
+  - IDs: "#camelCase"
+
+---
+# Event handling
+- Route all custom events through const `eventHub = document.querySelector(".container")`
+- Custom Event Naming 
+
+
+
