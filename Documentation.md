@@ -46,7 +46,7 @@
    - When Displays 5-day forecast for location selected in Park Select Dropdown 
    - Listens for "parkChosen" custom event
 
-9. Saved Itineraries 
+9. Itinerary List 
    - Displays list of all previously saved itineraries 
 
 ---
