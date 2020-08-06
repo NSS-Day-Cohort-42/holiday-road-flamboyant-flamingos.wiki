@@ -1,7 +1,7 @@
 # Components 
 ## Destination Selectors 
-- Specified as `<dropdown>`s in instructions 
 - **define cross-component styling? One person develops basic HTML/css template for this type of component?**
+- Specified as `<dropdown>`s in instructions 
 
 1. Park Selector 
    - Displays a list of options for a choice of National Park using NPS API
@@ -17,11 +17,10 @@
    - On selection, generates "attractionSelected" Custom Event with identifying detail ___ and dispatches it
 
 ## Destination Previews
+- **define cross-component styling? One person develops basic HTML/css template for this type of component?**
 - Each Destination Preview section should display
   - The chosen destination name
-  - A Details button that **on click?** displays more information about destination
-- **define cross-component styling? One person develops basic HTML/css template for this type of component?**
- 
+  - A Details button that **on click?** displays more information about destination 
 
 4. Park Preview
    - When a park is selected, displays name and details about the currently selected park
@@ -37,14 +36,14 @@
 
 ## Other
 
+8. Forecast
+   - When a park is selected, displays a 5-day forecast for the currently selected park 
+   - Listens for "parkChosen" custom event
+
 7. Save Itinerary
    - Specified as <button> in instructions 
    - Only enabled when selections exist for all 3 Destinations 
    - On click, saves a new _itinerary object_ to JSON db 
-
-8. Forecast
-   - When Displays 5-day forecast for location selected in Park Select Dropdown 
-   - Listens for "parkChosen" custom event
 
 9. Itinerary List 
    - Displays list of all previously saved itineraries 
