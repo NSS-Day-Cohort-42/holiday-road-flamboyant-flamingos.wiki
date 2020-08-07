@@ -43,7 +43,8 @@
 7. Save Itinerary
    - Specified as <button> in instructions 
    - Only enabled when selections exist for all 3 Destinations 
-   - On click, saves a new _itinerary object_ to JSON db 
+   - On click, saves a new _itinerary object_ to JSON db with 3 properties - {parkName: _value _ attractionName: _value _ eateryName: _value _} 
+
 
 9. Itinerary List 
    - Displays list of all previously saved itineraries 
