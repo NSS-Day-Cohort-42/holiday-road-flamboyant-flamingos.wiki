@@ -74,6 +74,8 @@
 # Themes/Styling
   - "Anna" persona
   - **Cross-component styling** : 
+  - Font Family for Dropdowns and Buttons: @import url('https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap'); font-family: Indie Flowers; 
+  - Font Family for Title and Text: @import url('https://fonts.googleapis.com/css2?family=Julius+Sans+One&display=swap'); font-family:'Julius Sans One', sans-serif;
 ---
 
 # Naming Conventions
